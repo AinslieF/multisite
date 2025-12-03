@@ -1,0 +1,27 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Bonbon', cursive;
+  background: #fff0f5;
+  color: #C8A2C8;
+}
+
+div {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #ffe4f0;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+h1, h2 {
+  color: #C8A2C8;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+p {
+  font-size: 18px;
+  text-align: center;
+}

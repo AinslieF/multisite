@@ -1,0 +1,36 @@
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: linear-gradient(90deg, #ff9ec1, #ff69b4);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  border-radius: 10px;
+}
+
+.logo {
+  color: #fffacd;
+  font-size: 28px;
+  font-weight: bold;
+  font-family: 'Emilys Candy', cursive;
+  letter-spacing: 2px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+.nav-links a {
+  color: #fffacd;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: bold;
+  transition: transform 0.3s, color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #89CFF0;
+  transform: scale(1.1);
+}
